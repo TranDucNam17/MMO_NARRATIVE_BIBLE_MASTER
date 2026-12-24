@@ -16,7 +16,7 @@
 | **Hỗn Nguyên Kiếp** | Biến cố va chạm không gian làm Linh Khí Khôi Phục, hợp nhất thế giới hiện đại với tàn tích tu tiên và dị giới thành **Hỗn Nguyên Đại Lục**. |
 | **Hỗn Nguyên Đại Lục** | Siêu đại lục hiện tại nơi diễn ra toàn bộ câu chuyện game — giao thoa giữa đô thị hiện đại, bí cảnh tu tiên, huyền huyễn và vùng cấm kinh dị. |
 | **Lễ Thức Tỉnh** | Nghi thức dành cho học sinh THPT nhằm kiểm tra tư chất Tam Đại Đạo và kết nối ấn ký từ 12 Cột Trụ Nguyên Bản. |
-| **Vĩnh Hằng Chân Chủ** | Danh hiệu tối cao ở tầng thứ 10 — đích đến cuối cùng của hành trình tu hành. |
+| **Vĩnh Hằng Chân Chủ** | Danh hiệu tối cao ở tầng thứ 10 (**Vĩnh Hằng Cảnh**) — đích đến cuối cùng của hành trình tu hành. |
 | **Quỷ Dị** | Tên gọi chung cho các thực thể, dị biến và hiện tượng kinh dị sinh ra từ 5 nguồn: Khe nứt Hư Vô, Oán khí cổ đại, Thí nghiệm lỗi, Tâm ma Thiên Đạo và Lòng tham con người. |
 | **Đô Thị Huyền Minh** | Thành phố tân thủ hiện đại đầu tiên nơi người chơi bắt đầu hành trình, được bảo vệ bởi tường thành linh năng. |
 | **Trường THPT Khải Nguyên** | Ngôi trường trung học phổ thông tại Đô Thị Huyền Minh — nơi diễn ra Lễ Thức Tỉnh mở màn game. |
@@ -34,7 +34,17 @@
 | **Phàm Thể** | Trạng thái khởi đầu của nhân vật mới tạo trước khi bước vào con đường tu hành. |
 | **Lý Trí / Tâm Ma (Sanity)** | Chỉ số phản ánh trạng thái tinh thần khi tiếp xúc với vùng Quỷ Dị hoặc khi Độ Kiếp. |
 | **Phó Bản Quy Tắc Quái Đàm** | Dạng phó bản đặc biệt (góc nhìn Top-down) sinh ra từ Tâm Ma của Thiên Đạo, yêu cầu người chơi tuân thủ luật sinh tồn đặc thù. |
-| **Độ Kiếp** | Thử thách bắt buộc khi đột phá từ một Đại Cảnh Giới lên cảnh giới cao hơn. |
+| **Độ Kiếp** | Thử thách bắt buộc khi đột phá từ một Đại Cảnh Giới lên cảnh giới cao hơn, gồm 2 giai đoạn: **Vượt Tâm Ma** và **Đỡ Lôi Kiếp**. |
+| **Nguyên Khí** | Tài nguyên tu luyện tích lũy từ đánh quái, đả tọa, hấp thụ Linh Thạch — dùng để đột phá các bậc cảnh giới trong Tam Đại Đạo. |
+| **Tiềm Năng** | Điểm thưởng rơi ra khi đánh quái/hoạt động (kiểu NRO/NSO) để người chơi tự do cộng vào các chỉ số nhân vật. |
+| **Song Tu** | Lối chơi tu luyện đồng thời cả nhánh **Linh Hồn** và nhánh **Nhục Thân** song song với cảnh giới Khí Nguyên. |
+| **Song Vũ Khí (Weapon Swap)** | Cơ chế cho phép mỗi nhân vật trang bị tối đa 2 loại vũ khí và chuyển đổi linh hoạt; Công pháp chỉ kích hoạt theo đúng loại vũ khí tương ứng. |
+| **Thức Tỉnh Định Kỳ (Mỗi 10 Level)** | Cơ hội nhận thêm Thiên Phú từ 1/12 Cột Trụ Nguyên Bản hoặc Thiên Phú Hệ Hiếm tại các mốc Lv 10, 20... 100. |
+| **Sáng Tạo Công Pháp** | Tính năng cho phép người chơi kết hợp Khung Chiêu Thức + Lõi Nguyên Tố + Hiệu Ứng để tạo ra kỹ năng riêng lắp vào 3 ô mở rộng. |
+| **Truyền Thừa** | Hệ thống nhiệm vụ/thử thách bí mật từ Cổ Tông Môn hoặc Học Viện để lĩnh ngộ kỹ năng/bí kíp hiếm. |
+| **Cờ Đen (Đồ Sát)** | Trạng thái PK cho phép tấn công mọi người chơi ngoài Khu An Toàn; tích Điểm Sát Khí và có thể bị Cục Điều Tra Quỷ Dị Truy Nã. |
+| **Thách Đấu Cá Cược (Wager Duel)** | Chế độ PK 1v1 tự nguyện cho phép 2 người chơi đặt cược tài nguyên, công pháp, pháp bảo không khóa qua hệ thống trung gian. |
+| **Tẩu Hỏa Nhập Ma** | Trạng thái cực đoan khi thanh **Lý Trí (Sanity)** tụt về 0%, khiến nhân vật mất kiểm soát và chịu sát thương nặng. |
 | **Vật phẩm Hỗ trợ Treo máy** | Vật phẩm tiêu hao có giới hạn giúp hỗ trợ cày cuốc cho người bận rộn (thay cho hệ thống Auto miễn phí tràn lan). |
 | **Linh Thạch** | Nguồn năng lượng / đơn vị tài nguyên cốt lõi dùng trong cả tu luyện, chế tạo công nghệ hiện đại và giao dịch. |
 
