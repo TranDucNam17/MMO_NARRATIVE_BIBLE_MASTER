@@ -45,6 +45,12 @@
 | **Cờ Đen (Đồ Sát)** | Trạng thái PK cho phép tấn công mọi người chơi ngoài Khu An Toàn; tích Điểm Sát Khí và có thể bị Cục Điều Tra Quỷ Dị Truy Nã. |
 | **Thách Đấu Cá Cược (Wager Duel)** | Chế độ PK 1v1 tự nguyện cho phép 2 người chơi đặt cược tài nguyên, công pháp, pháp bảo không khóa qua hệ thống trung gian. |
 | **Tẩu Hỏa Nhập Ma** | Trạng thái cực đoan khi thanh **Lý Trí (Sanity)** tụt về 0%, khiến nhân vật mất kiểm soát và chịu sát thương nặng. |
+| **Tiến Giai Trang Bị (Kim Sắc)** | Cơ chế nâng bậc giai trang bị qua 5 bậc (đỉnh cao là **Kim Sắc**); bậc càng cao yêu cầu nguyên liệu đặc biệt, thất bại không bảo hộ có thể tụt cấp/phẩm/giai. |
+| **Chuyển Hóa Cường Hóa** | Tính năng chuyển cấp cường hóa (`+1` đến `+16+`) từ trang bị cũ sang trang bị mới cùng loại ô. |
+| **Thức Tỉnh Trang Bị** | Cơ chế khai mở Thuộc Tính Ẩn và Nội Tại Đặc Biệt trên trang bị bậc cao. |
+| **Thôn Phệ Đệ Tử** | Cơ chế Hợp Thể vĩnh viễn cộng dồn chỉ số Đệ Tử vào Sư Phụ; muốn nhận Đệ Tử mới phải gom đủ `10 Khế Ước` + `Mảnh Huyết Mạch Linh Tộc`. |
+| **Giáng Linh Phù** | Vật phẩm kích hoạt kỹ năng chủ động **Hợp Thể Linh Thú** của Linh Thú bậc 8 (Vĩnh Hằng). |
+| **Song Tu Đạo Lữ** | Hệ thống kết nối giữa 2 người chơi cho phép chia sẻ `50%` (và lên tới `100%` với *Khế Ước Song Tu Đặc Biệt*) mọi chỉ số thuộc tính cho nhau. |
 | **Vật phẩm Hỗ trợ Treo máy** | Vật phẩm tiêu hao có giới hạn giúp hỗ trợ cày cuốc cho người bận rộn (thay cho hệ thống Auto miễn phí tràn lan). |
 | **Linh Thạch** | Nguồn năng lượng / đơn vị tài nguyên cốt lõi dùng trong cả tu luyện, chế tạo công nghệ hiện đại và giao dịch. |
 
