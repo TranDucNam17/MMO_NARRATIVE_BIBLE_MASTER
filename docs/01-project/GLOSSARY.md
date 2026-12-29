@@ -53,6 +53,8 @@
 | **Song Tu Đạo Lữ** | Hệ thống kết nối giữa 2 người chơi cho phép chia sẻ `50%` (và lên tới `100%` với *Khế Ước Song Tu Đặc Biệt*) mọi chỉ số thuộc tính cho nhau. |
 | **Vật phẩm Hỗ trợ Treo máy** | Vật phẩm tiêu hao có giới hạn giúp hỗ trợ cày cuốc cho người bận rộn (thay cho hệ thống Auto miễn phí tràn lan). |
 | **Linh Thạch** | Nguồn năng lượng / đơn vị tài nguyên cốt lõi dùng trong cả tu luyện, chế tạo công nghệ hiện đại và giao dịch. |
+| **Nguyên Linh Thạch (5 Bậc)** | Tài nguyên tu luyện & Tiến Giai trang bị cao cấp chia 5 bậc phẩm giai, cao nhất là **Kim Sắc**. |
+| **Hỗn Nguyên Ngọc** | Tiền tệ nạp (Premium Currency) của game; người chơi F2P vẫn có thể kiếm qua bán đồ trên Chợ, Đua Top, Sự kiện và Săn Boss Hàng Tuần. |
 
 ---
 
